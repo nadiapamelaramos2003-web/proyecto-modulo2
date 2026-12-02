@@ -1,0 +1,40 @@
+body{
+    background-color:#f8f9fa;
+}
+
+.banner img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-footer{
+    background:#0d6efd;
+    color:white;
+    font-weight:bold;
+}
+
+table{
+    background:white;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Productos</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/open-iconic/1.1.1/font/css/open-iconic-bootstrap.min.css">
+
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="index.html">Mi Tienda</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="productos.html">Productos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contacto.html">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<div class="container mt-5 pt-5">
+
+<nav>
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="index.html">Inicio</a>
+</li>
+
+<li class="breadcrumb-item active">
+Productos
+</li>
+</ol>
+</nav>
+
+<h2>Listado de Productos</h2>
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped">
+
+<thead class="table-dark">
+<tr>
+<th>Producto</th>
+<th>Precio</th>
+<th>Disponibilidad</th>
+<th>Estado</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Laptop</td>
+<td>$700</td>
+<td>10</td>
+<td>
+<span class="oi oi-check text-success"></span>
+Disponible
+</td>
+</tr>
+
+<tr>
+<td>Tablet</td>
+<td>$250</td>
+<td>5</td>
+<td>
+<span class="oi oi-check text-success"></span>
+Disponible
+</td>
+</tr>
+
+<tr>
+<td>Smartphone</td>
+<td>$450</td>
+<td>0</td>
+<td>
+<span class="oi oi-x text-danger"></span>
+Agotado
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
